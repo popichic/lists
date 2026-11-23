@@ -1,0 +1,397 @@
+#EXTM3U
+#https://www.rtve.es/play/
+#https://ztnr.rtve.es/ztnr/idAsset.m3u8
+
+
+########## Canales Generalistas ##########
+
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",La 1
+#idAsset="1688877"
+https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",La 1 Signos
+#idAsset="6805733"
+https://rtvelivestream.rtve.es/eventual/sign/sign_la1_main.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",La 1 Cataluña
+#idAsset="3293681"
+https://rtvelivestream.rtve.es/rtvesec/cat/la1_cat_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",La 1 Canarias
+#idAsset="5190066"
+https://rtvelivestream.rtve.es/rtvesec/can/la1_can_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",La 2
+#idAsset="1688885"
+https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",La 2 Signos
+#idAsset="6975423"
+https://rtvelivestream.rtve.es/eventual/sign/sign_la2_main.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",La 2 Cataluña
+#idAsset="3987218"
+https://rtvelivestream.rtve.es/rtvesec/cat/la2_cat_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",La 2 Canarias
+#idAsset="5468585"
+https://rtvelivestream.rtve.es/rtvesec/can/la2_can_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",TVEi Europa
+#idAsset=""
+https://rtvelivestream.rtve.es/rtvesec/int/tvei_eu_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",TVEi Asia
+#idAsset=""
+https://rtvelivestream.rtve.es/rtvesec/int/tvei_asia_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",TVEi América
+#idAsset=""
+https://rtvelivestream.rtve.es/rtvesec/int/tvei_ame_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Star TVE
+#idAsset=""
+https://rtvelivestream.rtve.es/rtvesec/int/star_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Clan
+#idAsset="5466990"
+https://rtvelivestream.rtve.es/rtvesec/clan/clan_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Clan int
+#idAsset=""
+https://rtvelivestream.rtve.es/rtvesec/int/clan_int_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",TDP
+#idAsset="1712295"
+https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",TDP Signos
+#idAsset=""
+https://rtvelivestream.rtve.es/eventual/sign/sign_tdp_main.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",24H
+#idAsset="1694255"
+https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",24h Signos
+#idAsset="6975424"
+https://rtvelivestream.rtve.es/eventual/sign/sign_24h_main.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",24h Cataluña
+#idAsset="4952053"
+https://rtvelivestream.rtve.es/rtvesec/cat/24h_cat_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",24h Canarias
+#idAsset="5473142"
+https://rtvelivestream.rtve.es/rtvesec/can/24h_can_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Sortesos Loterias
+#idAsset="1713088"
+https://rnelivestream.rtve.es/c21stream/selae/SELAE/master.m3u8
+
+
+########## Canales temáticos ##########
+
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RTVEplay 1
+#idAsset="2472039"
+https://rtvelivestream.rtve.es/eventual/gofast/playm1_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RTVEplay 2
+#idAsset="2472038"
+https://rtvelivestream.rtve.es/eventual/gofast/playm2_main.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RTVEplay 3
+#idAsset="2472037"
+https://rtvelivestream.rtve.es/eventual/gofast/playm3_main.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RTVEplay 4
+#idAsset="2472035"
+https://rtvelivestream.rtve.es/eventual/gofast/playm4_main.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RTVEplay 5
+#idAsset="16464388"
+https://rtvelivestream.rtve.es/eventual/gofast/playm5_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RTVEplay 6
+#idAsset="6909845"
+https://rtvelivestream.rtve.es/eventual/gofast/playm6_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RTVEplay 7
+#idAsset="6909843"
+https://rtvelivestream.rtve.es/eventual/gofast/playm7_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RTVEplay 8
+#idAsset=""
+https://rtvelivestream.rtve.es/eventual/gofast/playm8_main.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RTVEplay 9
+#idAsset="6922467"
+https://rtvelivestream.rtve.es/eventual/gofast/playm9_main.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RTVEplay 10
+#idAsset=""
+https://rtvelivestream.rtve.es/eventual/gofast/playm10_main.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RTVEplay 11
+#idAsset="6924117"
+https://rtvelivestream.rtve.es/eventual/gofast/playm11_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RTVEplay 12
+#idAsset="6987938"
+https://rtvelivestream.rtve.es/eventual/gofast/playm12_main.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RTVEplay 13
+#idAsset="16510071"
+https://rtvelivestream.rtve.es/eventual/gofast/playm13_main.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RTVEplay 14
+#idAsset=""
+https://rtvelivestream.rtve.es/eventual/gofast/playm14_main.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RTVEplay 15
+#idAsset="16541484"
+https://rtvelivestream.rtve.es/eventual/gofast/playm15_main.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RTVEplay 16
+#idAsset=""
+https://rtvelivestream.rtve.es/eventual/gofast/playm16_main.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RTVEplay 17
+#idAsset="16550764"
+https://rtvelivestream.rtve.es/eventual/gofast/playm17_main.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RTVEplay 18
+#idAsset=""
+https://rtvelivestream.rtve.es/eventual/gofast/playm18_main.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RTVEplay 19
+#idAsset=""
+https://rtvelivestream.rtve.es/eventual/gofast/playm19_main.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RTVEplay 20
+#idAsset=""
+https://rtvelivestream.rtve.es/eventual/gofast/playm20_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RTVEplay 21
+#idAsset=""
+https://rtvelivestream.rtve.es/eventual/gofast/playm21_main.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RTVEplay 22
+#idAsset=""
+https://rtvelivestream.rtve.es/eventual/gofast/playm22_main.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RTVEplay 23
+#idAsset="16824261"
+https://rtvelivestream.rtve.es/eventual/gofast/playm23_main.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RTVEplay 24
+#idAsset=""
+https://rtvelivestream.rtve.es/eventual/gofast/playm24_main.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RTVEplay 25
+#idAsset=""
+https://rtvelivestream.rtve.es/eventual/gofast/playm25_main.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RTVEplay 26
+#idAsset=""
+https://rtvelivestream.rtve.es/eventual/gofast/playm26_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RTVEplay 27
+#idAsset=""
+https://rtvelivestream.rtve.es/eventual/gofast/playm27_main_dvr.m3u8
+
+
+
+########## RTVE Ocasionales ##########
+
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Ocasional 1
+#idAsset="6108703"
+https://rtvelivestream.rtve.es/rtvesec/oca/irtve01_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Ocasional 2
+#idAsset="6108696"
+https://rtvelivestream.rtve.es/rtvesec/oca/irtve02_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Ocasional 3
+#idAsset="6108704"
+https://rtvelivestream.rtve.es/rtvesec/oca/irtve03_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Ocasional 4
+#idAsset="6108720"
+https://rtvelivestream.rtve.es/rtvesec/oca/irtve04_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Ocasional 5
+#idAsset="6108706"
+https://rtvelivestream.rtve.es/rtvesec/oca/irtve05_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Ocasional 6
+#idAsset="6108721"
+https://rtvelivestream.rtve.es/rtvesec/oca/irtve06_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Ocasional 7
+#idAsset="6712419"
+https://rtvelivestream.rtve.es/rtvesec/oca/irtve07_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Ocasional 8
+#idAsset="6712398"
+https://rtvelivestream.rtve.es/rtvesec/oca/irtve08_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Ocasional 9
+#idAsset="6712399"
+https://rtvelivestream.rtve.es/rtvesec/oca/irtve09_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Ocasional 10
+#idAsset="6712400"
+https://rtvelivestream.rtve.es/rtvesec/oca/irtve10_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Ocasional 11
+#idAsset="6712420"
+https://rtvelivestream.rtve.es/rtvesec/oca/irtve11_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Ocasional 12
+#idAsset="6712422"
+https://rtvelivestream.rtve.es/rtvesec/oca/irtve12_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Ocasional 13
+#idAsset="6712425"
+https://rtvelivestream.rtve.es/rtvesec/oca/irtve13_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Ocasional 14
+#idAsset="6712406"
+https://rtvelivestream.rtve.es/rtvesec/oca/irtve14_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Ocasional 15
+#idAsset="6712408"
+https://rtvelivestream.rtve.es/rtvesec/oca/irtve15_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Ocasional 16
+#idAsset="6712412"
+https://rtvelivestream.rtve.es/rtvesec/oca/irtve16_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Ocasional 17
+#idAsset="6712432"
+https://rtvelivestream.rtve.es/rtvesec/oca/irtve17_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Ocasional 18
+#idAsset="6712453"
+https://rtvelivestream.rtve.es/rtvesec/oca/irtve18_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Ocasional 19
+#idAsset="6712402"
+https://rtvelivestream.rtve.es/rtvesec/oca/irtve19_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Ocasional 20
+#idAsset="6712407"
+https://rtvelivestream.rtve.es/rtvesec/oca/irtve20_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Ocasional 21
+#idAsset="6712410"
+https://rtvelivestream.rtve.es/rtvesec/oca/irtve21_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Ocasional 22
+#idAsset="6712431"
+https://rtvelivestream.rtve.es/rtvesec/oca/irtve22_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Ocasional 23
+#idAsset="6712426"
+https://rtvelivestream.rtve.es/rtvesec/oca/irtve23_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Ocasional 24
+#idAsset="6712411"
+https://rtvelivestream.rtve.es/rtvesec/oca/irtve24_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Ocasional 25
+#idAsset=""
+https://rtvelivestream.rtve.es/rtvesec/oca/irtve25_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Ocasional 26
+#idAsset="6712456"
+https://rtvelivestream.rtve.es/eventual/oca/irtve26_main_dvr.m3u8
+
+
+
+
+########## Ocasionales Barcelona ##########
+
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Ocasional bcn 1
+#idAsset="6715226"
+https://rtvelivestream.rtve.es/rtvesec/oca/bcn01_main.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Ocasional bcn 1
+#idAsset="6715227"
+https://rtvelivestream.rtve.es/rtvesec/oca/bcn02_main.m3u8
+
+
+
+########## Centros Territoriales ##########
+
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",La 1 Andalucia
+#idAsset="5655949"
+https://rtvelivestream.rtve.es/eventual/terr/la1_anda_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",La 1 Aragón
+#idAsset="5656568"
+https://rtvelivestream.rtve.es/eventual/terr/la1_arag_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",La 1 Asturias
+#idAsset="5655950"
+https://rtvelivestream.rtve.es/eventual/terr/la1_astu_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",La 1 Canarias
+#idAsset="5190066"
+https://rtvelivestream.rtve.es/rtvesec/can/la1_can_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",La 1 Cantabria
+#idAsset="5656595"
+https://rtvelivestream.rtve.es/eventual/terr/la1_cant_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",La 1 Castilla la Mancha
+#idAsset="5655969"
+https://rtvelivestream.rtve.es/eventual/terr/la1_clm_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",La 1 Castilla y León
+#idAsset="5656597"
+https://rtvelivestream.rtve.es/eventual/terr/la1_cyl_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",La 1 Cataluña
+#idAsset="3293681"
+https://rtvelivestream.rtve.es/rtvesec/cat/la1_cat_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",La 1 Extremadura
+#idAsset="5656638"
+https://rtvelivestream.rtve.es/eventual/terr/la1_extr_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",La 1 Galicia
+#idAsset="5656640"
+https://rtvelivestream.rtve.es/eventual/terr/la1_gal_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",La 1 Illes Balears
+#idAsset="5656623"
+https://rtvelivestream.rtve.es/eventual/terr/la1_bale_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",La 1 La Rioja
+#idAsset="5656632"
+https://rtvelivestream.rtve.es/eventual/terr/la1_rioj_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",La 1 Comunidad de Madrid
+#idAsset="5660233"
+https://rtvelivestream.rtve.es/eventual/terr/la1_mad_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",La 1 Región de Murcia
+#idAsset="5656641"
+https://rtvelivestream.rtve.es/eventual/terr/la1_murc_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",La 1 Navarra
+#idAsset="5656642"
+https://rtvelivestream.rtve.es/eventual/terr/la1_nava_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",La 1 País Vasco
+#idAsset="5656629"
+https://rtvelivestream.rtve.es/eventual/terr/la1_pvasc_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",La 1 Comunidad Valenciana
+#idAsset="5657806"
+https://rtvelivestream.rtve.es/eventual/terr/la1_val_main_dvr.m3u8
+
+
+
+
+########## RNE ##########
+
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RNE para todos
+#idAsset="6688753"
+https://rtvelivestream.rtve.es/rtvesec/rne/rne_para_todos_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RNE
+#idAsset="1712486"
+https://rtvelivestream.rtve.es/rtvesec/rne/rne_r1_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RNE (cámara)
+#idAsset="6982891"
+https://rtvelivestream.rtve.es/rtvesec/rne/rne1_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Radio clasica
+#idAsset="1712494"
+https://rtvelivestream.rtve.es/rtvesec/rne/rne_r2_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Radio 3
+#idAsset="1712469"
+https://rtvelivestream.rtve.es/rtvesec/rne/rne_r3_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Radio 3 (cámara)
+#idAsset="2795617"
+https://rtvelivestream.rtve.es/rtvesec/rne/rne3_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",,Radio 4
+#idAsset="1712438"
+https://rtvelivestream.rtve.es/rtvesec/rne/rne_r4_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",,Radio 5
+#idAsset="1712404"
+https://rtvelivestream.rtve.es/rtvesec/rne/rne_r5_madrid_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",Radio Exterior
+#idAsset="1712490"
+https://rtvelivestream.rtve.es/rtvesec/rne/rne_re_main_dvr.m3u8
+
+
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RNE Especiales
+#idAsset="6982914"
+https://rtvelivestream.rtve.es/rtvesec/rne/rne_especiales_main_dvr.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RNE Ocasional 1
+#idAsset=""
+https://rnelivestream.rtve.es/rneoca/oca1/master.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RNE Ocasional 2
+#idAsset=""
+https://rnelivestream.rtve.es/rneoca/oca2/master.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RNE Ocasional 3
+#idAsset="6115277"
+https://rnelivestream.rtve.es/rneoca/oca3/master.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RNE Ocasional 4
+#idAsset=""
+https://rnelivestream.rtve.es/rneoca/oca4/master.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RNE Ocasional 5
+#idAsset="6115265"
+https://rnelivestream.rtve.es/rneoca/oca5/master.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RNE Ocasional 6
+#idAsset=""
+https://rnelivestream.rtve.es/rneoca/oca6/master.m3u8
+
+
+
+########## RTVE Institucional ##########
+
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RTVE Institucional 1
+#https://www.rtve.es/estatificados/ins1/ins1.shtml
+#idAsset="1227710"
+https://rtvelivestream.rtve.es/eventual/oca/ins1_main.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RTVE Institucional 2
+#https://www.rtve.es/estatificados/ins2/ins2.shtml
+#idAsset="1227724"
+https://rtvelivestream.rtve.es/eventual/oca/ins2_main.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RTVE Institucional 3
+#idAsset="1852801"
+https://rtvelivestream.rtve.es/eventual/oca/ins3_main.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RTVE Institucional 4
+#idAsset="1852830"
+https://rtvelivestream.rtve.es/eventual/oca/ins4_main.m3u8
+
+
+
+########## Canales UHD ##########
+
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",TVE 4K
+#idAsset="6867073"
+https://ztnr.rtve.es/ztnr/6867073.m3u8
+#EXTINF:0 tvg-id="" tvg-country="Spain" group-title="Spain" tvg-name="" tvg-logo="",RNE 4K
+#idAsset="6991161"
+https://rtvelivestream.rtve.es/segments/4k/radio3.m3u8
+
+
+
+
+
