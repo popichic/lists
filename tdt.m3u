@@ -17,6 +17,35 @@ https://vfpc.gb.vodafone.es/sdash/LIVE$CUP001/2.mpd/Manifest.mpd?start=LIVE&end=
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|9f53d3251cf14978b42f810615f3893a:6d82bfbdf887b843c27662367ddca7ad
 https://vfpc.gb.vodafone.es/sdash/LIVE$CUP047/2.mpd/Manifest.mpd?start=LIVE&end=END&device=DASH_XDSL_SSP_ENC_LIVE
 
+#EXTINF:-1 tvg-chno="" tvg-id="" tvg-logo="" group-title="", Antena 3
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:mimetype=application/dash+xml
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|8237067f4b584be5a005907d0f2f85d8:667a1671bdd50ab62e28ea8bb3e54bce
+https://vfpc.gb.vodafone.es/sdash/LIVE$CUP002/2.mpd/Manifest.mpd?start=LIVE&end=END&device=DASH_XDSL_SSP_ENC_LIVE
+
+#EXTINF:-1 tvg-chno="" tvg-id="" tvg-logo="" group-title="", Cuatro
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:mimetype=application/dash+xml
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|34b996d03c5c4d73b9d48052cc2ce24e:394653b6fc7e012c04443747bf509ff2
+https://vfpc.gb.vodafone.es/sdash/LIVE$CUP048/2.mpd/Manifest.mpd?start=LIVE&end=END&device=DASH_XDSL_SSP_ENC_LIVE
+
+#EXTINF:-1 tvg-chno="" tvg-id="" tvg-logo="" group-title="", Tele5
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:mimetype=application/dash+xml
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|5ffad74fc164482cab0202da652d01d4:8f9e8555ae2872fc1cc6bf08d1d8904a
+https://vfpc.gb.vodafone.es/sdash/LIVE$CUP049/2.mpd/Manifest.mpd?start=LIVE&end=END&device=DASH_XDSL_SSP_ENC_LIVE
+
+#EXTINF:-1 tvg-chno="" tvg-id="" tvg-logo="" group-title="", La Sexta
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:mimetype=application/dash+xml
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|ad1527c4bce44eb386053b17d38e6d17:5efeb23117cc7dee630d809cbcae0c20
+https://vfpc.gb.vodafone.es/sdash/LIVE$CUP003/2.mpd/Manifest.mpd?start=LIVE&end=END&device=DASH_XDSL_SSP_ENC_LIVE
+
+#EXTINF:-1 tvg-chno="" tvg-id="" tvg-logo="https://imggallery.github.io/rtv/img/poster_tv/la_septima.jpg" group-title="", La Siete
+#KODIPROP:mimetype=application/dash+xml
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|7664734a83894be8987c4a40a8f6bbdf:210e029d7802bbdd87ca9dc7c2a108ae
+https://vfpc.gb.vodafone.es/sdash/LIVE$CUP016/2.mpd/Manifest.mpd?start=LIVE&end=END&device=DASH_XDSL_SSP_ENC_LIVE
+
 
 
 
