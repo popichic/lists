@@ -1,4 +1,33 @@
 #EXTM3U
+#EXTINF:-1 tvg-chno="" tvg-id="" tvg-logo="" group-title="", La1 UHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:mimetype=application/dash+xml
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|a2a59f97a6d940e8a388c88e957d24fc:a9e6c7adbbf125654827f89df47fe896
+https://vfpc.gb.vodafone.es/sdash/LIVE$CUP001_UHD/2.mpd/Manifest.mpd.mpd?start=LIVE&end=END&device=DASH_PC_AVC_ENC_RB_UHD
+
+#EXTINF:-1 tvg-chno="" tvg-id="" tvg-logo="" group-title="", La1 HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:mimetype=application/dash+xml
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|98c422903bec495e8a6f79168adb4221:97ae7fe3df7e5a3b4e92618fb5a83a6c
+https://vfpc.gb.vodafone.es/sdash/LIVE$CUP001/2.mpd/Manifest.mpd?start=LIVE&end=END&device=DASH_XDSL_SSP_ENC_LIVE
+
+#EXTINF:-1 tvg-chno="" tvg-id="" tvg-logo="" group-title="", La2 HD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:mimetype=application/dash+xml
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|9f53d3251cf14978b42f810615f3893a:6d82bfbdf887b843c27662367ddca7ad
+https://vfpc.gb.vodafone.es/sdash/LIVE$CUP047/2.mpd/Manifest.mpd?start=LIVE&end=END&device=DASH_XDSL_SSP_ENC_LIVE
+
+
+
+
+#EXTINF:-1 tvg-chno="" tvg-id="" tvg-logo="https://onetoro.tv/assets/icon/Logotipo.svg" group-title="Vodafone", OneToro
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:mimetype=application/dash+xml
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|e9ea64457ac54e8b810882bf8154ca5e:6460093b52241504709d89f62124098f
+https://vfpc.gb.vodafone.es/sdash/LIVE$CUP052/2.mpd/Manifest.mpd?start=LIVE&end=END&device=DASH_XDSL_SSP_ENC_LIVE
+
+
+
 #EXTINF:-1 tvg-chno="" tvg-id="" tvg-logo="" group-title="",France 2
 https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-chno="" tvg-id="" tvg-logo="" group-title="",France 3
@@ -15,12 +44,6 @@ https://pl1-tv-cdn.alcom.ax/__cl/cg:live/__c/SVT1/__op/dash-wv/__dci/Alcom_SVT1/
 #KODIPROP:mimetype=application/dash+xml
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|6e1821a8dbb042ea8d408875e38b2bee:dff35024469e958c9d7e005f22158a0e
 https://vfpc.gb.vodafone.es/sdash/LIVE$CUP235/2.mpd/Manifest.mpd?start=LIVE&end=END&device=DASH_XDSL_SSP_ENC_LIVE
-
-#EXTINF:-1 tvg-chno="" tvg-id="" tvg-logo="https://onetoro.tv/assets/icon/Logotipo.svg" group-title="Vodafone", OneToro
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:mimetype=application/dash+xml
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|e9ea64457ac54e8b810882bf8154ca5e:6460093b52241504709d89f62124098f
-https://vfpc.gb.vodafone.es/sdash/LIVE$CUP052/2.mpd/Manifest.mpd?start=LIVE&end=END&device=DASH_XDSL_SSP_ENC_LIVE
 
 #EXTINF:-1 tvg-chno="" tvg-id="" tvg-logo="" group-title="amz",Canal Cocina
 #KODIPROP:inputstream=inputstream.adaptive
