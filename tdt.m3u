@@ -1,0 +1,37 @@
+#EXTM3U
+#EXTINF:-1 tvg-chno="" tvg-id="" tvg-logo="" group-title="",France 2
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-chno="" tvg-id="" tvg-logo="" group-title="",France 3
+https://n-2-1.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-chno="" tvg-id="" tvg-logo="" group-title="agile", SVT 1
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:mimetype=application/dash+xml
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|4eaf8ef72674621e1e656182e523db1e:8c2d0c0a44d1513be6db50a39fc80cad
+https://pl1-tv-cdn.alcom.ax/__cl/cg:live/__c/SVT1/__op/dash-wv/__dci/Alcom_SVT1/__f/manifest.mpd
+
+#EXTINF:-1 tvg-chno="" tvg-id="" tvg-logo="" group-title="Vodafone", 𝙳𝙰𝚉𝙽 1 BAR
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:mimetype=application/dash+xml
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|6e1821a8dbb042ea8d408875e38b2bee:dff35024469e958c9d7e005f22158a0e
+https://vfpc.gb.vodafone.es/sdash/LIVE$CUP235/2.mpd/Manifest.mpd?start=LIVE&end=END&device=DASH_XDSL_SSP_ENC_LIVE
+
+#EXTINF:-1 tvg-chno="" tvg-id="" tvg-logo="" group-title="Vodafone", OneToro
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:mimetype=application/dash+xml
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|e9ea64457ac54e8b810882bf8154ca5e:6460093b52241504709d89f62124098f
+https://vfpc.gb.vodafone.es/sdash/LIVE$CUP052/2.mpd/Manifest.mpd?start=LIVE&end=END&device=DASH_XDSL_SSP_ENC_LIVE
+
+#EXTINF:-1 tvg-chno="" tvg-id="" tvg-logo="" group-title="amz",Canal Cocina
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:mimetype=application/dash+xml
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|63de85cf715c4f1172d94ca23ab56977:c9e85be7ef107f49f70cecc39b5e1e78
+https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/dash/enc/ulduhfsvym/out/v1/62ffe76fbf4a40ada482df60d46edab1/cenc.mpd
+
+#EXTINF:-1 tvg-chno="" tvg-id="" tvg-logo="" group-title="Euskaltel", 𝙳𝙰𝚉𝙽 LALIGA 1
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:mimetype=application/dash+xml
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|55d6fb98721edb5ba8103a9cf21071d4:4a2158d932e315ffe13f72e44aad457e
+https://live.euskaltel.com/__cl/cg:lv-r4/__c/DAZN_LALIGA1/__op/dash-wv/__f/manifest.mpd
+
+
